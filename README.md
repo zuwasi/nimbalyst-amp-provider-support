@@ -1,5 +1,12 @@
 # Nimbalyst is the visual workspace for building with Codex and Claude Code
 
+> **Experimental Amp provider support fork:** this public fork/branch is being
+> used to explore adding Amp Code as an additional Nimbalyst coding-agent
+> provider. The repository remains MIT-licensed by default, with the existing
+> AGPL-3.0 package-specific license for `packages/collabv3/`. See
+> [LICENSING.md](./LICENSING.md) for the exact license boundaries and AGPL
+> compliance requirements.
+
 [Nimbalyst](https://nimbalyst.com) is a free, local, interactive visual editor & session manager where builders maximize speed, bandwidth, and context with Codex, Claude Code, Opencode (alpha), Copilot (alpha) by collaborating visually on files, sessions, and tasks:
 - Iterate visually with coding agents in your markdown, mockups, diagrams, csv, Excalidraw, data models, and code. Approve the coding agent's changes in red/green WYSIWYG, edit, annotate.
 - Manage multiple sessions in parallel and in kanban. Search, resume, link sessions to files and files to sessions. For developers we include git management, AI commit, workstreams, worktrees, and terminal.
